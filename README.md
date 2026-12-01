@@ -25,14 +25,20 @@ While exploring, I also create new columns and check the results again. For exam
 
 ## Folder structure
 
+Every project follows the same layout. New projects get the next number.
+
 ```
 data-analysis-process/
 ├── README.md
-└── 01_insurance-claim/
-    ├── README.md
-    ├── Insurance_dataset_EDA.ipynb
-    └── data/
-        └── insurance_data.csv
+├── 01_project-name/
+│   ├── README.md
+│   ├── analysis.ipynb
+│   └── data/
+│       └── dataset.csv
+├── 02_project-name/
+│   └── ...
+└── n_project-name/
+    └── ...
 ```
 
 ## Tools
@@ -55,3 +61,11 @@ Then open a project folder and run its notebook.
 ## About me
 
 I'm Avinash, an AI and Machine Learning diploma student from India, working towards becoming an AI Engineer.
+
+---
+
+<div align="center">
+
+Made by [Avinash Phadtare](https://github.com/AvinashPhadtare)
+
+</div>
