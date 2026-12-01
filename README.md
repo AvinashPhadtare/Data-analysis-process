@@ -1,1 +1,57 @@
-# Data-analysis-process
+# Data Analysis Process
+
+A spreadsheet with a thousand rows doesn't tell you much by just looking at it. This repo is where I practise getting answers out of such data, one project at a time.
+
+Each project has its own folder with the notebook, the data and a short README.
+
+## Projects
+
+| No. | Project | Question | Main finding |
+|---|---|---|---|
+| 01 | [Insurance Claim Analysis](01_insurance-claim/) | What affects a person's insurance claim amount? | Smokers claim about 3.8 times more than non-smokers on average |
+
+## The process I follow
+
+| Step | What I do | Example from the insurance project |
+|---|---|---|
+| 1. Ask questions | Decide what I want to find out | Do smokers claim more? |
+| 2. Gather | Load the data | Read `insurance_data.csv` with Pandas |
+| 3. Assess | Look for problems | Found 5 missing ages and 3 missing regions |
+| 4. Clean | Fix those problems | Filled missing ages with the median, 38 |
+| 5. Explore | Study one column, then two, then many | Compared claim amounts of smokers and non-smokers |
+| 6. Conclude | Write down the answers | Smoking has the strongest link to the claim amount |
+
+While exploring, I also create new columns and check the results again. For example, grouping BMI into categories showed that obese smokers claim far more than others.
+
+## Folder structure
+
+```
+data-analysis-process/
+├── README.md
+└── 01_insurance-claim/
+    ├── README.md
+    ├── Insurance_dataset_EDA.ipynb
+    └── data/
+        └── insurance_data.csv
+```
+
+## Tools
+
+Python, Pandas, NumPy, Matplotlib and Seaborn.
+
+## Run it on your computer
+
+You need Python installed.
+
+```bash
+git clone https://github.com/AvinashPhadtare/data-analysis-process.git
+cd data-analysis-process
+pip install pandas numpy matplotlib seaborn jupyter
+jupyter notebook
+```
+
+Then open a project folder and run its notebook.
+
+## About me
+
+I'm Avinash, an AI and Machine Learning diploma student from India, working towards becoming an AI Engineer.
