@@ -9,6 +9,7 @@ Each project has its own folder with the notebook, the data and a short README.
 | No. | Project | Question | Main finding |
 |---|---|---|---|
 | 01 | [Insurance Claim Analysis](01_insurance-claim/) | What affects a person's insurance claim amount? | Smokers claim about 3.8 times more than non-smokers on average |
+| 02 | [Titanic Survival Analysis](02_titanic-survival/) | Which passengers were more likely to survive? | Women survived about 3.9 times more than men (74.2% vs 18.9%), in every class |
 
 ## The process I follow
 
