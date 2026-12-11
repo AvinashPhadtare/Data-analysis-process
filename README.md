@@ -10,6 +10,7 @@ Each project has its own folder with the notebook, the data and a short README.
 |---|---|---|---|
 | 01 | [Insurance Claim Analysis](01_insurance-claim/) | What affects a person's insurance claim amount? | Smokers claim about 3.8 times more than non-smokers on average |
 | 02 | [Titanic Survival Analysis](02_titanic-survival/) | Which passengers were more likely to survive? | Women survived about 3.9 times more than men (74.2% vs 18.9%), in every class |
+| 03 | [Telco Customer Churn Analysis](03_telco-churn/) | Which customers are more likely to leave the company? | Month-to-month customers churn at 42.7%, against 2.8% on a two year contract |
 
 ## The process I follow
 
