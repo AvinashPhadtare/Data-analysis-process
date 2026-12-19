@@ -5,13 +5,13 @@ A spreadsheet with a thousand rows doesn't tell you much by just looking at it. 
 Each project has its own folder with the notebook, the data and a short README.
 
 ## Projects
-
+ 
 | No. | Project | Question | Main finding |
 |---|---|---|---|
 | 01 | [Insurance Claim Analysis](01_insurance-claim/) | What affects a person's insurance claim amount? | Smokers claim about 3.8 times more than non-smokers on average |
 | 02 | [Titanic Survival Analysis](02_titanic-survival/) | Which passengers were more likely to survive? | Women survived about 3.9 times more than men (74.2% vs 18.9%), in every class |
 | 03 | [Telco Customer Churn Analysis](03_telco-churn/) | Which customers are more likely to leave the company? | Month-to-month customers churn at 42.7%, against 2.8% on a two year contract |
-
+| 04 | [House Prices Analysis](04_house-prices/) | What makes one house sell for more than another? | Overall quality has the strongest link to price (0.79). The median price goes from $50,150 for rating 1 to $432,390 for rating 10 |
 ## The process I follow
 
 | Step | What I do | Example from the insurance project |
